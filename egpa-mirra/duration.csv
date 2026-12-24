@@ -1,0 +1,6 @@
+weeks,positive_mepolizumab,positive_placebo,no_positive_documented_mepolizumab,no_positive_documented_placebo
+0,4,10,28,45
+>0 to <12,0,2,8,6
+12 to <24,4,0,5,3
+24 to <36,2,0,8,0
+>=36,3,1,6,1
