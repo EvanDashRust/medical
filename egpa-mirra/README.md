@@ -2,7 +2,7 @@
 
 **Citation audit · 24 December 2026 · Open for review**
 
-Two guidelines describe no difference in response to mepolizumab across antibody groups in eosinophilic granulomatosis with polyangiitis (EGPA). Both cite the same 2017 clinical trial report. In its fourth limitation, that report says the investigators **did not analyze outcomes by ANCA status**.
+Two guidelines discuss whether people with eosinophilic granulomatosis with polyangiitis (EGPA) respond differently to mepolizumab depending on their antibody status. Both describe no observed difference and cite the same 2017 clinical trial report. In its fourth limitation, that report says the investigators **did not analyze outcomes by ANCA status**.
 
 A separate analysis of the same trial later reported results by *history* of a positive test. Both groups appeared to benefit. How much the treatment effect differs between groups remains uncertain.
 
@@ -18,9 +18,15 @@ ANCA stands for antineutrophil cytoplasmic antibodies. The question here is whet
 | [Hellmich et al., EULAR 2022 update](https://doi.org/10.1136/ard-2022-223764) | [Discussion under Recommendation 2](https://ard.bmj.com/content/early/2023/03/16/ard-2022-223764), references 77 and 78 | The authors describe no observed difference by ANCA status across two trials. Reference 78 is the mepolizumab trial. This audit excludes the separate rituximab claim. |
 | [Wechsler et al., NEJM (2017), MIRRA](https://doi.org/10.1056/NEJMoa1702079) | [Discussion, fourth limitation](https://www.nejm.org/doi/full/10.1056/NEJMoa1702079) and [supplement, Tables S3–S4](https://www.nejm.org/doi/suppl/10.1056/NEJMoa1702079/suppl_file/nejmoa1702079_appendix.pdf) | “Fourth, because less than 10% of the participants were ANCA-positive at baseline, analyses of outcomes according to ANCA status were not performed.” Table S4 reports other subgroups. |
 
-A guideline can reasonably say that current evidence is insufficient to choose different treatments on the basis of ANCA alone. The [2020 international consensus](https://doi.org/10.1164/rccm.202005-1628SO) took that position while explicitly recognizing the missing analysis ([PDF p. 10](https://cris.maastrichtuniversity.nl/ws/files/77352782/Damoiseaux_2020_International_consensus_on_antineutrophil_cytoplasm.pdf#page=10)). The concern is the supporting prose attributing a negative comparison to a report that expressly omitted it.
+A guideline can reasonably say that current evidence is insufficient to choose different treatments on the basis of ANCA alone. The [2020 international consensus](https://doi.org/10.1164/rccm.202005-1628SO) took that position while explicitly recognizing the missing analysis ([PDF p. 10](https://cris.maastrichtuniversity.nl/ws/files/77352782/Damoiseaux_2020_International_consensus_on_antineutrophil_cytoplasm.pdf#page=10)). Statement 14 itself cautiously describes insufficient evidence to require different approaches. The question concerns its supporting discussion and the supporting text for EULAR Recommendation 2. The references may serve as shorthand for the trial as a whole. A reader following either citation to the 2017 publication cannot verify the subgroup comparison there.
 
 ## What other evidence was available?
+
+**2017 supplementary appendix.** Table S3 includes ANCA counts. Table S4 breaks down accrued remission by region, age, sex, race, baseline immunosuppressive therapy, disease duration and baseline eosinophil count. It supplies no ANCA-specific treatment comparison.
+
+**2019 secondary analysis.** [Steinfeld et al.](https://pubmed.ncbi.nlm.nih.gov/30578883/) list ANCA in [the characteristics table on PDF p. 3](https://api.repository.cam.ac.uk/server/api/core/bitstreams/8c0fe137-3e42-4e06-bcbc-eec9e5143420/content#page=3). The table columns group patients by blood eosinophil count. The efficacy analyses examine eosinophil count, oral steroid dose and weight. We found no comparison of mepolizumab versus placebo by ANCA status in that article.
+
+**Test timing.** Steinfeld’s table footnote describes screening for the count of 13. The original supplement places 13 under visit 2 baseline characteristics. Terrier reports seven positive at screening. We cannot reconcile those labels from aggregate reports alone. We use each source’s own definitions and take all outcome counts directly from Terrier’s Table 2.
 
 A [conference abstract published 31 August 2022](https://www.egms.de/static/de/meetings/dgrh2022/22dgrh203.shtml) described a post hoc analysis before both guidelines appeared. The authors may have had the wider MIRRA evidence in mind. The citations alone cannot establish what they consulted.
 
