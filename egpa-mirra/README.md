@@ -53,6 +53,6 @@ An [exploratory calculation](METHODS.md) illustrates the uncertainty. With these
 
 ## Reproduce or challenge the audit
 
-Run `python3 check.py` with Python 3.8 or newer. The script reads [counts.csv](counts.csv) and needs no network or third-party libraries. See [methods and review questions](METHODS.md) and the [short thread](THREAD.md).
+Run `python3 check.py` with Python 3.8 or newer. The script reads [counts.csv](counts.csv) and needs no network or third-party libraries. See [methods and review questions](METHODS.md).
 
 This AI-assisted review used public papers and aggregate results. It has not undergone peer review. Corrections are welcome, especially a source that directly reports a treatment-by-ANCA comparison in MIRRA. Please include a stable link, page or table, ANCA definition and endpoint. Keep personal medical details out of public issues.
